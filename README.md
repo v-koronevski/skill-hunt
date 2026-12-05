@@ -2,7 +2,7 @@
 
 A small 3D browser game built with three.js. A little engineer grows into an agentic engineer: collect hard and soft skills to fill the skill rose, survive waves of "hype bugs", pick upgrades and weapons, and beat four promotion bosses and a final interview.
 
-It is a single `index.html` with no build step. three.js loads from the jsDelivr CDN.
+It is a single `index.html` with no build step. three.js loads from the jsDelivr CDN. Music and sound effects are synthesized live with the Web Audio API, so there are no audio files.
 
 ## Play
 
@@ -17,7 +17,8 @@ It is a single `index.html` with no build step. three.js loads from the jsDelivr
 | Jump (double jump with an upgrade) | Space | Jump button |
 | Dash (brief invulnerability) | Shift | Dash button |
 | Pick upgrade card | 1 / 2 / 3 or click | Tap |
-| Pause | P | — |
+| Pause menu (resume, restart, quit, volume) | Esc / P, or the Pause button | Pause button |
+| Music on/off | M or the Music button | Music button |
 
 Shooting is automatic: every weapon targets the nearest threat.
 
